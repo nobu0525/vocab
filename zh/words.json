@@ -1474,5 +1474,41 @@
     "example_ja": "あなたの服はとてもきれいです。",
     "audio_word": "audio/piaoliang_word.mp3",
     "audio_example": "audio/piaoliang_example.mp3"
+  },
+  {
+    "date": "2026-11-29",
+    "hsk": 1,
+    "zh": "饭馆",
+    "pinyin": "fànguǎn",
+    "ja": "レストラン・食堂",
+    "example_zh": "这个饭馆很好。",
+    "example_pinyin": "zhè ge fànguǎn hěn hǎo.",
+    "example_ja": "このレストランはとてもいいです。",
+    "audio_word": "audio/fanguan_word.mp3",
+    "audio_example": "audio/fanguan_example.mp3"
+  },
+  {
+    "date": "2026-11-29",
+    "hsk": 1,
+    "zh": "同学",
+    "pinyin": "tóngxué",
+    "ja": "クラスメート・同級生",
+    "example_zh": "他是我的同学。",
+    "example_pinyin": "tā shì wǒ de tóngxué.",
+    "example_ja": "彼は私のクラスメートです。",
+    "audio_word": "audio/tongxue_word.mp3",
+    "audio_example": "audio/tongxue_example.mp3"
+  },
+  {
+    "date": "2026-11-29",
+    "hsk": 1,
+    "zh": "前面",
+    "pinyin": "qiánmiàn",
+    "ja": "前・前方",
+    "example_zh": "商店在前面。",
+    "example_pinyin": "shāngdiàn zài qiánmiàn.",
+    "example_ja": "店は前にあります。",
+    "audio_word": "audio/qianmian_word.mp3",
+    "audio_example": "audio/qianmian_example.mp3"
   }
 ]
