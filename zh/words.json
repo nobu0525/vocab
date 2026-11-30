@@ -1510,5 +1510,41 @@
     "example_ja": "店は前にあります。",
     "audio_word": "audio/qianmian_word.mp3",
     "audio_example": "audio/qianmian_example.mp3"
+  },
+  {
+    "date": "2026-11-30",
+    "hsk": 1,
+    "zh": "后面",
+    "pinyin": "hòumiàn",
+    "ja": "後ろ・後方",
+    "example_zh": "学校在医院后面。",
+    "example_pinyin": "xuéxiào zài yīyuàn hòumiàn.",
+    "example_ja": "学校は病院の後ろにあります。",
+    "audio_word": "audio/houmian_word.mp3",
+    "audio_example": "audio/houmian_example.mp3"
+  },
+  {
+    "date": "2026-11-30",
+    "hsk": 1,
+    "zh": "回",
+    "pinyin": "huí",
+    "ja": "帰る・戻る",
+    "example_zh": "我明天回家。",
+    "example_pinyin": "wǒ míngtiān huí jiā.",
+    "example_ja": "私は明日家に帰ります。",
+    "audio_word": "audio/hui_word.mp3",
+    "audio_example": "audio/hui_example.mp3"
+  },
+  {
+    "date": "2026-11-30",
+    "hsk": 1,
+    "zh": "怎么",
+    "pinyin": "zěnme",
+    "ja": "どう・どうやって",
+    "example_zh": "这个字怎么读？",
+    "example_pinyin": "zhè ge zì zěnme dú?",
+    "example_ja": "この字はどう読みますか？",
+    "audio_word": "audio/zenme_word.mp3",
+    "audio_example": "audio/zenme_example.mp3"
   }
 ]
