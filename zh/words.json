@@ -1546,5 +1546,41 @@
     "example_ja": "この字はどう読みますか？",
     "audio_word": "audio/zenme_word.mp3",
     "audio_example": "audio/zenme_example.mp3"
+  },
+  {
+    "date": "2026-12-01",
+    "hsk": 1,
+    "zh": "坐",
+    "pinyin": "zuò",
+    "ja": "座る・（乗り物に）乗る",
+    "example_zh": "我坐出租车去。",
+    "example_pinyin": "wǒ zuò chūzūchē qù.",
+    "example_ja": "私はタクシーに乗って行きます。",
+    "audio_word": "audio/zuo_sit_word.mp3",
+    "audio_example": "audio/zuo_sit_example.mp3"
+  },
+  {
+    "date": "2026-12-01",
+    "hsk": 1,
+    "zh": "住",
+    "pinyin": "zhù",
+    "ja": "住む・泊まる",
+    "example_zh": "你住在哪儿？",
+    "example_pinyin": "nǐ zhù zài nǎr?",
+    "example_ja": "あなたはどこに住んでいますか？",
+    "audio_word": "audio/zhu_word.mp3",
+    "audio_example": "audio/zhu_example.mp3"
+  },
+  {
+    "date": "2026-12-01",
+    "hsk": 1,
+    "zh": "时候",
+    "pinyin": "shíhou",
+    "ja": "時・ころ",
+    "example_zh": "你什么时候回家？",
+    "example_pinyin": "nǐ shénme shíhou huí jiā?",
+    "example_ja": "あなたはいつ家に帰りますか？",
+    "audio_word": "audio/shihou_word.mp3",
+    "audio_example": "audio/shihou_example.mp3"
   }
 ]
