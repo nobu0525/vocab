@@ -1582,5 +1582,41 @@
     "example_ja": "あなたはいつ家に帰りますか？",
     "audio_word": "audio/shihou_word.mp3",
     "audio_example": "audio/shihou_example.mp3"
+  },
+  {
+    "date": "2026-12-02",
+    "hsk": 1,
+    "zh": "开",
+    "pinyin": "kāi",
+    "ja": "開ける・（車を）運転する",
+    "example_zh": "请开门。",
+    "example_pinyin": "qǐng kāi mén.",
+    "example_ja": "ドアを開けてください。",
+    "audio_word": "audio/kai_word.mp3",
+    "audio_example": "audio/kai_example.mp3"
+  },
+  {
+    "date": "2026-12-02",
+    "hsk": 1,
+    "zh": "能",
+    "pinyin": "néng",
+    "ja": "〜できる・〜してもよい",
+    "example_zh": "我能去吗？",
+    "example_pinyin": "wǒ néng qù ma?",
+    "example_ja": "私は行ってもいいですか？",
+    "audio_word": "audio/neng_word.mp3",
+    "audio_example": "audio/neng_example.mp3"
+  },
+  {
+    "date": "2026-12-02",
+    "hsk": 1,
+    "zh": "和",
+    "pinyin": "hé",
+    "ja": "〜と（並列・一緒に）",
+    "example_zh": "我和妈妈去商店。",
+    "example_pinyin": "wǒ hé māma qù shāngdiàn.",
+    "example_ja": "私は母と店に行きます。",
+    "audio_word": "audio/he_and_word.mp3",
+    "audio_example": "audio/he_and_example.mp3"
   }
 ]
