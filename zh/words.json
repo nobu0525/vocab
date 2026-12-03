@@ -1618,5 +1618,41 @@
     "example_ja": "私は母と店に行きます。",
     "audio_word": "audio/he_and_word.mp3",
     "audio_example": "audio/he_and_example.mp3"
+  },
+  {
+    "date": "2026-12-03",
+    "hsk": 1,
+    "zh": "太",
+    "pinyin": "tài",
+    "ja": "〜すぎる・とても",
+    "example_zh": "今天太热了。",
+    "example_pinyin": "jīntiān tài rè le.",
+    "example_ja": "今日は暑すぎます。",
+    "audio_word": "audio/tai_word.mp3",
+    "audio_example": "audio/tai_example.mp3"
+  },
+  {
+    "date": "2026-12-03",
+    "hsk": 1,
+    "zh": "都",
+    "pinyin": "dōu",
+    "ja": "みんな・全部",
+    "example_zh": "我们都是学生。",
+    "example_pinyin": "wǒmen dōu shì xuésheng.",
+    "example_ja": "私たちはみんな学生です。",
+    "audio_word": "audio/dou_word.mp3",
+    "audio_example": "audio/dou_example.mp3"
+  },
+  {
+    "date": "2026-12-03",
+    "hsk": 1,
+    "zh": "这儿",
+    "pinyin": "zhèr",
+    "ja": "ここ",
+    "example_zh": "我住在这儿。",
+    "example_pinyin": "wǒ zhù zài zhèr.",
+    "example_ja": "私はここに住んでいます。",
+    "audio_word": "audio/zher_word.mp3",
+    "audio_example": "audio/zher_example.mp3"
   }
 ]
