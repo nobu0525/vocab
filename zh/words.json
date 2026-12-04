@@ -1654,5 +1654,41 @@
     "example_ja": "私はここに住んでいます。",
     "audio_word": "audio/zher_word.mp3",
     "audio_example": "audio/zher_example.mp3"
+  },
+  {
+    "date": "2026-12-04",
+    "hsk": 1,
+    "zh": "里",
+    "pinyin": "lǐ",
+    "ja": "〜の中",
+    "example_zh": "杯子里有水。",
+    "example_pinyin": "bēizi lǐ yǒu shuǐ.",
+    "example_ja": "コップの中に水があります。",
+    "audio_word": "audio/li_word.mp3",
+    "audio_example": "audio/li_example.mp3"
+  },
+  {
+    "date": "2026-12-04",
+    "hsk": 1,
+    "zh": "分钟",
+    "pinyin": "fēnzhōng",
+    "ja": "〜分間",
+    "example_zh": "我想睡十分钟。",
+    "example_pinyin": "wǒ xiǎng shuì shí fēnzhōng.",
+    "example_ja": "私は10分寝たいです。",
+    "audio_word": "audio/fenzhong_word.mp3",
+    "audio_example": "audio/fenzhong_example.mp3"
+  },
+  {
+    "date": "2026-12-04",
+    "hsk": 1,
+    "zh": "先生",
+    "pinyin": "xiānsheng",
+    "ja": "〜さん（男性への敬称）・夫",
+    "example_zh": "王先生是医生。",
+    "example_pinyin": "Wáng xiānsheng shì yīshēng.",
+    "example_ja": "王さんは医者です。",
+    "audio_word": "audio/xiansheng_word.mp3",
+    "audio_example": "audio/xiansheng_example.mp3"
   }
 ]
