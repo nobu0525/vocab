@@ -1690,5 +1690,41 @@
     "example_ja": "王さんは医者です。",
     "audio_word": "audio/xiansheng_word.mp3",
     "audio_example": "audio/xiansheng_example.mp3"
+  },
+  {
+    "date": "2026-12-05",
+    "hsk": 1,
+    "zh": "那儿",
+    "pinyin": "nàr",
+    "ja": "そこ・あそこ",
+    "example_zh": "你去那儿吗？",
+    "example_pinyin": "nǐ qù nàr ma?",
+    "example_ja": "あなたはあそこへ行きますか？",
+    "audio_word": "audio/naer_word.mp3",
+    "audio_example": "audio/naer_example.mp3"
+  },
+  {
+    "date": "2026-12-05",
+    "hsk": 1,
+    "zh": "哪",
+    "pinyin": "nǎ",
+    "ja": "どれ・どの",
+    "example_zh": "你是哪国人？",
+    "example_pinyin": "nǐ shì nǎ guó rén?",
+    "example_ja": "あなたはどこの国の人ですか？",
+    "audio_word": "audio/na3_word.mp3",
+    "audio_example": "audio/na3_example.mp3"
+  },
+  {
+    "date": "2026-12-05",
+    "hsk": 1,
+    "zh": "块",
+    "pinyin": "kuài",
+    "ja": "元（お金の単位・口語）・〜個（かたまり）",
+    "example_zh": "这个苹果三块钱。",
+    "example_pinyin": "zhè ge píngguǒ sān kuài qián.",
+    "example_ja": "このリンゴは3元です。",
+    "audio_word": "audio/kuai_word.mp3",
+    "audio_example": "audio/kuai_example.mp3"
   }
 ]
