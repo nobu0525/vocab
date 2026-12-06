@@ -1726,5 +1726,41 @@
     "example_ja": "このリンゴは3元です。",
     "audio_word": "audio/kuai_word.mp3",
     "audio_example": "audio/kuai_example.mp3"
+  },
+  {
+    "date": "2026-12-06",
+    "hsk": 1,
+    "zh": "上",
+    "pinyin": "shàng",
+    "ja": "上・〜の上",
+    "example_zh": "书在桌子上。",
+    "example_pinyin": "shū zài zhuōzi shàng.",
+    "example_ja": "本は机の上にあります。",
+    "audio_word": "audio/shang_word.mp3",
+    "audio_example": "audio/shang_example.mp3"
+  },
+  {
+    "date": "2026-12-06",
+    "hsk": 1,
+    "zh": "呢",
+    "pinyin": "ne",
+    "ja": "〜は？（聞き返し）・〜しているところ",
+    "example_zh": "我很好，你呢？",
+    "example_pinyin": "wǒ hěn hǎo, nǐ ne?",
+    "example_ja": "私は元気です、あなたは？",
+    "audio_word": "audio/ne_word.mp3",
+    "audio_example": "audio/ne_example.mp3"
+  },
+  {
+    "date": "2026-12-06",
+    "hsk": 1,
+    "zh": "小姐",
+    "pinyin": "xiǎojiě",
+    "ja": "〜さん（若い女性への敬称）・お嬢さん",
+    "example_zh": "李小姐是老师。",
+    "example_pinyin": "Lǐ xiǎojiě shì lǎoshī.",
+    "example_ja": "李さんは先生です。",
+    "audio_word": "audio/xiaojie_word.mp3",
+    "audio_example": "audio/xiaojie_example.mp3"
   }
 ]
