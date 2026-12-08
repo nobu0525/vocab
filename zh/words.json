@@ -1798,5 +1798,41 @@
     "example_ja": "あなたは中国語を話せますか？",
     "audio_word": "audio/hanyu_word.mp3",
     "audio_example": "audio/hanyu_example.mp3"
+  },
+  {
+    "date": "2026-12-08",
+    "hsk": 1,
+    "zh": "北京",
+    "pinyin": "Běijīng",
+    "ja": "北京（中国の首都）",
+    "example_zh": "我想去北京。",
+    "example_pinyin": "wǒ xiǎng qù Běijīng.",
+    "example_ja": "私は北京に行きたいです。",
+    "audio_word": "audio/beijing_word.mp3",
+    "audio_example": "audio/beijing_example.mp3"
+  },
+  {
+    "date": "2026-12-08",
+    "hsk": 1,
+    "zh": "看见",
+    "pinyin": "kànjiàn",
+    "ja": "見える・見かける",
+    "example_zh": "我看见你了。",
+    "example_pinyin": "wǒ kànjiàn nǐ le.",
+    "example_ja": "あなたを見かけました。",
+    "audio_word": "audio/kanjian_word.mp3",
+    "audio_example": "audio/kanjian_example.mp3"
+  },
+  {
+    "date": "2026-12-08",
+    "hsk": 1,
+    "zh": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "ja": "少し",
+    "example_zh": "我会说一点儿汉语。",
+    "example_pinyin": "wǒ huì shuō yìdiǎnr Hànyǔ.",
+    "example_ja": "私は中国語を少し話せます。",
+    "audio_word": "audio/yidianr_word.mp3",
+    "audio_example": "audio/yidianr_example.mp3"
   }
 ]
