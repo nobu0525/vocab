@@ -1834,5 +1834,41 @@
     "example_ja": "私は中国語を少し話せます。",
     "audio_word": "audio/yidianr_word.mp3",
     "audio_example": "audio/yidianr_example.mp3"
+  },
+  {
+    "date": "2026-12-09",
+    "hsk": 1,
+    "zh": "本",
+    "pinyin": "běn",
+    "ja": "〜冊（本を数える）",
+    "example_zh": "我有三本书。",
+    "example_pinyin": "wǒ yǒu sān běn shū.",
+    "example_ja": "私は本を3冊持っています。",
+    "audio_word": "audio/ben_word.mp3",
+    "audio_example": "audio/ben_example.mp3"
+  },
+  {
+    "date": "2026-12-09",
+    "hsk": 1,
+    "zh": "字",
+    "pinyin": "zì",
+    "ja": "字・文字",
+    "example_zh": "这个字怎么读？",
+    "example_pinyin": "zhè ge zì zěnme dú?",
+    "example_ja": "この字はどう読みますか？",
+    "audio_word": "audio/zi_word.mp3",
+    "audio_example": "audio/zi_example.mp3"
+  },
+  {
+    "date": "2026-12-09",
+    "hsk": 1,
+    "zh": "些",
+    "pinyin": "xiē",
+    "ja": "いくつか・少し（不定の数量）",
+    "example_zh": "我想买一些水果。",
+    "example_pinyin": "wǒ xiǎng mǎi yìxiē shuǐguǒ.",
+    "example_ja": "私は果物をいくつか買いたいです。",
+    "audio_word": "audio/xie1_word.mp3",
+    "audio_example": "audio/xie1_example.mp3"
   }
 ]
