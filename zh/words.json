@@ -1870,5 +1870,41 @@
     "example_ja": "私は果物をいくつか買いたいです。",
     "audio_word": "audio/xie1_word.mp3",
     "audio_example": "audio/xie1_example.mp3"
+  },
+  {
+    "date": "2026-12-10",
+    "hsk": 1,
+    "zh": "的",
+    "pinyin": "de",
+    "ja": "〜の（所有・修飾）",
+    "example_zh": "这是我的书。",
+    "example_pinyin": "zhè shì wǒ de shū.",
+    "example_ja": "これは私の本です。",
+    "audio_word": "audio/de_word.mp3",
+    "audio_example": "audio/de_example.mp3"
+  },
+  {
+    "date": "2026-12-10",
+    "hsk": 1,
+    "zh": "了",
+    "pinyin": "le",
+    "ja": "〜した（完了）・〜になった（変化）",
+    "example_zh": "我买了一个苹果。",
+    "example_pinyin": "wǒ mǎi le yí ge píngguǒ.",
+    "example_ja": "私はリンゴを1つ買いました。",
+    "audio_word": "audio/le_word.mp3",
+    "audio_example": "audio/le_example.mp3"
+  },
+  {
+    "date": "2026-12-10",
+    "hsk": 2,
+    "zh": "也",
+    "pinyin": "yě",
+    "ja": "〜も",
+    "example_zh": "我也是学生。",
+    "example_pinyin": "wǒ yě shì xuéshēng.",
+    "example_ja": "私も学生です。",
+    "audio_word": "audio/ye_word.mp3",
+    "audio_example": "audio/ye_example.mp3"
   }
 ]
