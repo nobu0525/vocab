@@ -1906,5 +1906,41 @@
     "example_ja": "私も学生です。",
     "audio_word": "audio/ye_word.mp3",
     "audio_example": "audio/ye_example.mp3"
+  },
+  {
+    "date": "2026-12-11",
+    "hsk": 2,
+    "zh": "您",
+    "pinyin": "nín",
+    "ja": "あなた（丁寧な言い方）",
+    "example_zh": "您好，请坐。",
+    "example_pinyin": "nín hǎo, qǐng zuò.",
+    "example_ja": "こんにちは、どうぞお座りください。",
+    "audio_word": "audio/nin_word.mp3",
+    "audio_example": "audio/nin_example.mp3"
+  },
+  {
+    "date": "2026-12-11",
+    "hsk": 2,
+    "zh": "生日",
+    "pinyin": "shēngrì",
+    "ja": "誕生日",
+    "example_zh": "生日快乐！",
+    "example_pinyin": "shēngrì kuàilè!",
+    "example_ja": "お誕生日おめでとう！",
+    "audio_word": "audio/shengri_word.mp3",
+    "audio_example": "audio/shengri_example.mp3"
+  },
+  {
+    "date": "2026-12-11",
+    "hsk": 2,
+    "zh": "手机",
+    "pinyin": "shǒujī",
+    "ja": "携帯電話・スマホ",
+    "example_zh": "这是我的手机。",
+    "example_pinyin": "zhè shì wǒ de shǒujī.",
+    "example_ja": "これは私のスマホです。",
+    "audio_word": "audio/shouji_word.mp3",
+    "audio_example": "audio/shouji_example.mp3"
   }
 ]
