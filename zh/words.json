@@ -1942,5 +1942,41 @@
     "example_ja": "これは私のスマホです。",
     "audio_word": "audio/shouji_word.mp3",
     "audio_example": "audio/shouji_example.mp3"
+  },
+  {
+    "date": "2026-12-12",
+    "hsk": 2,
+    "zh": "孩子",
+    "pinyin": "háizi",
+    "ja": "子ども",
+    "example_zh": "我有两个孩子。",
+    "example_pinyin": "wǒ yǒu liǎng ge háizi.",
+    "example_ja": "私には子どもが2人います。",
+    "audio_word": "audio/haizi_word.mp3",
+    "audio_example": "audio/haizi_example.mp3"
+  },
+  {
+    "date": "2026-12-12",
+    "hsk": 2,
+    "zh": "咖啡",
+    "pinyin": "kāfēi",
+    "ja": "コーヒー",
+    "example_zh": "我想喝咖啡。",
+    "example_pinyin": "wǒ xiǎng hē kāfēi.",
+    "example_ja": "コーヒーが飲みたいです。",
+    "audio_word": "audio/kafei_word.mp3",
+    "audio_example": "audio/kafei_example.mp3"
+  },
+  {
+    "date": "2026-12-12",
+    "hsk": 2,
+    "zh": "好吃",
+    "pinyin": "hǎochī",
+    "ja": "おいしい（食べ物）",
+    "example_zh": "这个菜很好吃。",
+    "example_pinyin": "zhège cài hěn hǎochī.",
+    "example_ja": "この料理はとてもおいしいです。",
+    "audio_word": "audio/haochi_word.mp3",
+    "audio_example": "audio/haochi_example.mp3"
   }
 ]
