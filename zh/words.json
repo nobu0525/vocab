@@ -1978,5 +1978,41 @@
     "example_ja": "この料理はとてもおいしいです。",
     "audio_word": "audio/haochi_word.mp3",
     "audio_example": "audio/haochi_example.mp3"
+  },
+  {
+    "date": "2026-12-13",
+    "hsk": 2,
+    "zh": "便宜",
+    "pinyin": "piányi",
+    "ja": "安い（値段）",
+    "example_zh": "这个很便宜。",
+    "example_pinyin": "zhège hěn piányi.",
+    "example_ja": "これはとても安いです。",
+    "audio_word": "audio/pianyi_word.mp3",
+    "audio_example": "audio/pianyi_example.mp3"
+  },
+  {
+    "date": "2026-12-13",
+    "hsk": 2,
+    "zh": "贵",
+    "pinyin": "guì",
+    "ja": "（値段が）高い",
+    "example_zh": "太贵了！",
+    "example_pinyin": "tài guì le!",
+    "example_ja": "高すぎます！",
+    "audio_word": "audio/gui_word.mp3",
+    "audio_example": "audio/gui_example.mp3"
+  },
+  {
+    "date": "2026-12-13",
+    "hsk": 2,
+    "zh": "快",
+    "pinyin": "kuài",
+    "ja": "速い・早く",
+    "example_zh": "快来！",
+    "example_pinyin": "kuài lái!",
+    "example_ja": "早く来て！",
+    "audio_word": "audio/kuai4_word.mp3",
+    "audio_example": "audio/kuai4_example.mp3"
   }
 ]
