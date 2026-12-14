@@ -2014,5 +2014,41 @@
     "example_ja": "早く来て！",
     "audio_word": "audio/kuai4_word.mp3",
     "audio_example": "audio/kuai4_example.mp3"
+  },
+  {
+    "date": "2026-12-14",
+    "hsk": 2,
+    "zh": "慢",
+    "pinyin": "màn",
+    "ja": "遅い・ゆっくり",
+    "example_zh": "请说慢一点儿。",
+    "example_pinyin": "qǐng shuō màn yìdiǎnr.",
+    "example_ja": "もう少しゆっくり話してください。",
+    "audio_word": "audio/man4_word.mp3",
+    "audio_example": "audio/man4_example.mp3"
+  },
+  {
+    "date": "2026-12-14",
+    "hsk": 2,
+    "zh": "远",
+    "pinyin": "yuǎn",
+    "ja": "遠い",
+    "example_zh": "学校很远。",
+    "example_pinyin": "xuéxiào hěn yuǎn.",
+    "example_ja": "学校はとても遠いです。",
+    "audio_word": "audio/yuan3_word.mp3",
+    "audio_example": "audio/yuan3_example.mp3"
+  },
+  {
+    "date": "2026-12-14",
+    "hsk": 2,
+    "zh": "近",
+    "pinyin": "jìn",
+    "ja": "近い",
+    "example_zh": "我家很近。",
+    "example_pinyin": "wǒ jiā hěn jìn.",
+    "example_ja": "私の家はとても近いです。",
+    "audio_word": "audio/jin4_word.mp3",
+    "audio_example": "audio/jin4_example.mp3"
   }
 ]
