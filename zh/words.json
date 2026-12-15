@@ -2050,5 +2050,41 @@
     "example_ja": "私の家はとても近いです。",
     "audio_word": "audio/jin4_word.mp3",
     "audio_example": "audio/jin4_example.mp3"
+  },
+  {
+    "date": "2026-12-15",
+    "hsk": 2,
+    "zh": "大家",
+    "pinyin": "dàjiā",
+    "ja": "みんな・皆さん",
+    "example_zh": "大家好！",
+    "example_pinyin": "dàjiā hǎo!",
+    "example_ja": "皆さん、こんにちは！",
+    "audio_word": "audio/dajia_word.mp3",
+    "audio_example": "audio/dajia_example.mp3"
+  },
+  {
+    "date": "2026-12-15",
+    "hsk": 2,
+    "zh": "走",
+    "pinyin": "zǒu",
+    "ja": "歩く・行く（出発する）",
+    "example_zh": "我们走吧。",
+    "example_pinyin": "wǒmen zǒu ba.",
+    "example_ja": "さあ、行きましょう。",
+    "audio_word": "audio/zou_word.mp3",
+    "audio_example": "audio/zou_example.mp3"
+  },
+  {
+    "date": "2026-12-15",
+    "hsk": 2,
+    "zh": "跑步",
+    "pinyin": "pǎobù",
+    "ja": "ジョギングする・走る",
+    "example_zh": "我每天跑步。",
+    "example_pinyin": "wǒ měitiān pǎobù.",
+    "example_ja": "私は毎日ジョギングします。",
+    "audio_word": "audio/paobu_word.mp3",
+    "audio_example": "audio/paobu_example.mp3"
   }
 ]
