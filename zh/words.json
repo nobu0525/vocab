@@ -2086,5 +2086,41 @@
     "example_ja": "私は毎日ジョギングします。",
     "audio_word": "audio/paobu_word.mp3",
     "audio_example": "audio/paobu_example.mp3"
+  },
+  {
+    "date": "2026-12-16",
+    "hsk": 2,
+    "zh": "唱歌",
+    "pinyin": "chànggē",
+    "ja": "歌を歌う",
+    "example_zh": "我喜欢唱歌。",
+    "example_pinyin": "wǒ xǐhuan chànggē.",
+    "example_ja": "私は歌うのが好きです。",
+    "audio_word": "audio/changge_word.mp3",
+    "audio_example": "audio/changge_example.mp3"
+  },
+  {
+    "date": "2026-12-16",
+    "hsk": 2,
+    "zh": "跳舞",
+    "pinyin": "tiàowǔ",
+    "ja": "踊る・ダンスする",
+    "example_zh": "她很会跳舞。",
+    "example_pinyin": "tā hěn huì tiàowǔ.",
+    "example_ja": "彼女はダンスがとても上手です。",
+    "audio_word": "audio/tiaowu_word.mp3",
+    "audio_example": "audio/tiaowu_example.mp3"
+  },
+  {
+    "date": "2026-12-16",
+    "hsk": 2,
+    "zh": "游泳",
+    "pinyin": "yóuyǒng",
+    "ja": "泳ぐ・水泳",
+    "example_zh": "我会游泳。",
+    "example_pinyin": "wǒ huì yóuyǒng.",
+    "example_ja": "私は泳げます。",
+    "audio_word": "audio/youyong_word.mp3",
+    "audio_example": "audio/youyong_example.mp3"
   }
 ]
