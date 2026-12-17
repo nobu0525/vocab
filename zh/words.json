@@ -2122,5 +2122,41 @@
     "example_ja": "私は泳げます。",
     "audio_word": "audio/youyong_word.mp3",
     "audio_example": "audio/youyong_example.mp3"
+  },
+  {
+    "date": "2026-12-17",
+    "hsk": 2,
+    "zh": "起床",
+    "pinyin": "qǐchuáng",
+    "ja": "起きる・起床する",
+    "example_zh": "我七点起床。",
+    "example_pinyin": "wǒ qī diǎn qǐchuáng.",
+    "example_ja": "私は7時に起きます。",
+    "audio_word": "audio/qichuang_word.mp3",
+    "audio_example": "audio/qichuang_example.mp3"
+  },
+  {
+    "date": "2026-12-17",
+    "hsk": 2,
+    "zh": "晚上",
+    "pinyin": "wǎnshang",
+    "ja": "夜・晩",
+    "example_zh": "晚上好！",
+    "example_pinyin": "wǎnshang hǎo!",
+    "example_ja": "こんばんは！",
+    "audio_word": "audio/wanshang_word.mp3",
+    "audio_example": "audio/wanshang_example.mp3"
+  },
+  {
+    "date": "2026-12-17",
+    "hsk": 2,
+    "zh": "时间",
+    "pinyin": "shíjiān",
+    "ja": "時間",
+    "example_zh": "你有时间吗？",
+    "example_pinyin": "nǐ yǒu shíjiān ma?",
+    "example_ja": "時間はありますか？",
+    "audio_word": "audio/shijian_word.mp3",
+    "audio_example": "audio/shijian_example.mp3"
   }
 ]
