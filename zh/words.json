@@ -2158,5 +2158,41 @@
     "example_ja": "時間はありますか？",
     "audio_word": "audio/shijian_word.mp3",
     "audio_example": "audio/shijian_example.mp3"
+  },
+  {
+    "date": "2026-12-18",
+    "hsk": 2,
+    "zh": "早上",
+    "pinyin": "zǎoshang",
+    "ja": "朝",
+    "example_zh": "早上我喝咖啡。",
+    "example_pinyin": "zǎoshang wǒ hē kāfēi.",
+    "example_ja": "朝、私はコーヒーを飲みます。",
+    "audio_word": "audio/zaoshang_word.mp3",
+    "audio_example": "audio/zaoshang_example.mp3"
+  },
+  {
+    "date": "2026-12-18",
+    "hsk": 2,
+    "zh": "小时",
+    "pinyin": "xiǎoshí",
+    "ja": "〜時間（時間の長さ）",
+    "example_zh": "我学习一个小时。",
+    "example_pinyin": "wǒ xuéxí yí ge xiǎoshí.",
+    "example_ja": "私は1時間勉強します。",
+    "audio_word": "audio/xiaoshi_word.mp3",
+    "audio_example": "audio/xiaoshi_example.mp3"
+  },
+  {
+    "date": "2026-12-18",
+    "hsk": 2,
+    "zh": "休息",
+    "pinyin": "xiūxi",
+    "ja": "休む・休憩する",
+    "example_zh": "我想休息。",
+    "example_pinyin": "wǒ xiǎng xiūxi.",
+    "example_ja": "私は休みたいです。",
+    "audio_word": "audio/xiuxi_word.mp3",
+    "audio_example": "audio/xiuxi_example.mp3"
   }
 ]
