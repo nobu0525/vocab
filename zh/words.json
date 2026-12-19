@@ -2194,5 +2194,41 @@
     "example_ja": "私は休みたいです。",
     "audio_word": "audio/xiuxi_word.mp3",
     "audio_example": "audio/xiuxi_example.mp3"
+  },
+  {
+    "date": "2026-12-19",
+    "hsk": 2,
+    "zh": "牛奶",
+    "pinyin": "niúnǎi",
+    "ja": "牛乳",
+    "example_zh": "我每天喝牛奶。",
+    "example_pinyin": "wǒ měitiān hē niúnǎi.",
+    "example_ja": "私は毎日牛乳を飲みます。",
+    "audio_word": "audio/niunai_word.mp3",
+    "audio_example": "audio/niunai_example.mp3"
+  },
+  {
+    "date": "2026-12-19",
+    "hsk": 2,
+    "zh": "鸡蛋",
+    "pinyin": "jīdàn",
+    "ja": "卵（鶏の卵）",
+    "example_zh": "我买十个鸡蛋。",
+    "example_pinyin": "wǒ mǎi shí ge jīdàn.",
+    "example_ja": "私は卵を10個買います。",
+    "audio_word": "audio/jidan_word.mp3",
+    "audio_example": "audio/jidan_example.mp3"
+  },
+  {
+    "date": "2026-12-19",
+    "hsk": 2,
+    "zh": "面条",
+    "pinyin": "miàntiáo",
+    "ja": "麺・麺類",
+    "example_zh": "我喜欢吃面条。",
+    "example_pinyin": "wǒ xǐhuan chī miàntiáo.",
+    "example_ja": "私は麺を食べるのが好きです。",
+    "audio_word": "audio/miantiao_word.mp3",
+    "audio_example": "audio/miantiao_example.mp3"
   }
 ]
