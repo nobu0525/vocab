@@ -2686,5 +2686,41 @@
     "example_ja": "私は麺を食べるのが好きです。",
     "audio_word": "audio/miantiao_word.mp3",
     "audio_example": "audio/miantiao_example.mp3"
+  },
+  {
+    "date": "2026-12-20",
+    "hsk": 2,
+    "zh": "黑",
+    "pinyin": "hēi",
+    "ja": "黒い・黒",
+    "example_zh": "我的手机是黑的。",
+    "example_pinyin": "wǒ de shǒujī shì hēi de.",
+    "example_ja": "私の携帯電話は黒いです。",
+    "audio_word": "audio/hei_word.mp3",
+    "audio_example": "audio/hei_example.mp3"
+  },
+  {
+    "date": "2026-12-20",
+    "hsk": 2,
+    "zh": "羊肉",
+    "pinyin": "yángròu",
+    "ja": "羊肉・ラム肉",
+    "example_zh": "我喜欢吃羊肉。",
+    "example_pinyin": "wǒ xǐhuan chī yángròu.",
+    "example_ja": "私は羊肉を食べるのが好きです。",
+    "audio_word": "audio/yangrou_word.mp3",
+    "audio_example": "audio/yangrou_example.mp3"
+  },
+  {
+    "date": "2026-12-20",
+    "hsk": 2,
+    "zh": "自行车",
+    "pinyin": "zìxíngchē",
+    "ja": "自転車",
+    "example_zh": "这是我的自行车。",
+    "example_pinyin": "zhè shì wǒ de zìxíngchē.",
+    "example_ja": "これは私の自転車です。",
+    "audio_word": "audio/zixingche_word.mp3",
+    "audio_example": "audio/zixingche_example.mp3"
   }
 ]
