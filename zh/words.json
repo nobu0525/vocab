@@ -2722,5 +2722,41 @@
     "example_ja": "これは私の自転車です。",
     "audio_word": "audio/zixingche_word.mp3",
     "audio_example": "audio/zixingche_example.mp3"
+  },
+  {
+    "date": "2026-12-21",
+    "hsk": 2,
+    "zh": "妻子",
+    "pinyin": "qīzi",
+    "ja": "妻",
+    "example_zh": "我的妻子是老师。",
+    "example_pinyin": "wǒ de qīzi shì lǎoshī.",
+    "example_ja": "私の妻は先生です。",
+    "audio_word": "audio/qizi_word.mp3",
+    "audio_example": "audio/qizi_example.mp3"
+  },
+  {
+    "date": "2026-12-21",
+    "hsk": 2,
+    "zh": "丈夫",
+    "pinyin": "zhàngfu",
+    "ja": "夫",
+    "example_zh": "她的丈夫是医生。",
+    "example_pinyin": "tā de zhàngfu shì yīshēng.",
+    "example_ja": "彼女の夫は医者です。",
+    "audio_word": "audio/zhangfu_word.mp3",
+    "audio_example": "audio/zhangfu_example.mp3"
+  },
+  {
+    "date": "2026-12-21",
+    "hsk": 2,
+    "zh": "身体",
+    "pinyin": "shēntǐ",
+    "ja": "体・健康",
+    "example_zh": "我身体很好。",
+    "example_pinyin": "wǒ shēntǐ hěn hǎo.",
+    "example_ja": "私は体の調子がいいです（元気です）。",
+    "audio_word": "audio/shenti_word.mp3",
+    "audio_example": "audio/shenti_example.mp3"
   }
 ]
