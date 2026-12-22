@@ -178,7 +178,7 @@ document.getElementById('speed').addEventListener('input', (e) => {
   document.getElementById('speedVal').textContent = parseFloat(e.target.value).toFixed(1) + 'x';
 });
 
-fetch('words.json')
+fetch('words.json', {cache: 'no-cache'})
   .then(r => r.json())
   .then(data => {
     ALL = data;

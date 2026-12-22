@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ページが見つかりません</title>
+<script>
+  // URLの後ろに余分な文字が付いた場合も中国語単語帳を開く
+  if (location.pathname.indexOf('/vocab/zh') === 0) location.replace('/vocab/zh/');
+</script>
+<style>body{background:#0f1115;color:#e8e9ec;font-family:-apple-system,"Hiragino Sans",sans-serif;text-align:center;padding:60px 20px}a{color:#4da3ff}</style>
+</head>
+<body><p>ページが見つかりません</p><p><a href="/vocab/zh/">中国語単語帳を開く</a></p></body>
+</html>
