@@ -2758,5 +2758,41 @@
     "example_ja": "私は体の調子がいいです（元気です）。",
     "audio_word": "audio/shenti_word.mp3",
     "audio_example": "audio/shenti_example.mp3"
+  },
+  {
+    "date": "2026-12-22",
+    "hsk": 2,
+    "zh": "左边",
+    "pinyin": "zuǒbian",
+    "ja": "左・左側",
+    "example_zh": "医院在左边。",
+    "example_pinyin": "yīyuàn zài zuǒbian.",
+    "example_ja": "病院は左側にあります。",
+    "audio_word": "audio/zuobian_word.mp3",
+    "audio_example": "audio/zuobian_example.mp3"
+  },
+  {
+    "date": "2026-12-22",
+    "hsk": 2,
+    "zh": "右边",
+    "pinyin": "yòubian",
+    "ja": "右・右側",
+    "example_zh": "商店在右边。",
+    "example_pinyin": "shāngdiàn zài yòubian.",
+    "example_ja": "お店は右側にあります。",
+    "audio_word": "audio/youbian_word.mp3",
+    "audio_example": "audio/youbian_example.mp3"
+  },
+  {
+    "date": "2026-12-22",
+    "hsk": 2,
+    "zh": "机场",
+    "pinyin": "jīchǎng",
+    "ja": "空港",
+    "example_zh": "我们去机场。",
+    "example_pinyin": "wǒmen qù jīchǎng.",
+    "example_ja": "私たちは空港へ行きます。",
+    "audio_word": "audio/jichang_word.mp3",
+    "audio_example": "audio/jichang_example.mp3"
   }
 ]
