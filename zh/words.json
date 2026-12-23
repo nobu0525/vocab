@@ -2794,5 +2794,41 @@
     "example_ja": "私たちは空港へ行きます。",
     "audio_word": "audio/jichang_word.mp3",
     "audio_example": "audio/jichang_example.mp3"
+  },
+  {
+    "date": "2026-12-23",
+    "hsk": 1,
+    "zh": "说话",
+    "pinyin": "shuōhuà",
+    "ja": "話す、ものを言う",
+    "example_zh": "他在说话。",
+    "example_pinyin": "tā zài shuōhuà.",
+    "example_ja": "彼は話しています。",
+    "audio_word": "audio/shuohua_word.mp3",
+    "audio_example": "audio/shuohua_example.mp3"
+  },
+  {
+    "date": "2026-12-23",
+    "hsk": 2,
+    "zh": "教室",
+    "pinyin": "jiàoshì",
+    "ja": "教室",
+    "example_zh": "学生在教室里。",
+    "example_pinyin": "xuésheng zài jiàoshì lǐ.",
+    "example_ja": "学生は教室の中にいます。",
+    "audio_word": "audio/jiaoshi_word.mp3",
+    "audio_example": "audio/jiaoshi_example.mp3"
+  },
+  {
+    "date": "2026-12-23",
+    "hsk": 2,
+    "zh": "公共汽车",
+    "pinyin": "gōnggòng qìchē",
+    "ja": "路線バス",
+    "example_zh": "我坐公共汽车去学校。",
+    "example_pinyin": "wǒ zuò gōnggòng qìchē qù xuéxiào.",
+    "example_ja": "私はバスで学校へ行きます。",
+    "audio_word": "audio/gonggongqiche_word.mp3",
+    "audio_example": "audio/gonggongqiche_example.mp3"
   }
 ]
