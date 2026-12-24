@@ -2830,5 +2830,41 @@
     "example_ja": "私はバスで学校へ行きます。",
     "audio_word": "audio/gonggongqiche_word.mp3",
     "audio_example": "audio/gonggongqiche_example.mp3"
+  },
+  {
+    "date": "2026-12-24",
+    "hsk": 2,
+    "zh": "忙",
+    "pinyin": "máng",
+    "ja": "忙しい",
+    "example_zh": "我今天很忙。",
+    "example_pinyin": "wǒ jīntiān hěn máng.",
+    "example_ja": "私は今日忙しいです。",
+    "audio_word": "audio/mang_word.mp3",
+    "audio_example": "audio/mang_example.mp3"
+  },
+  {
+    "date": "2026-12-24",
+    "hsk": 2,
+    "zh": "累",
+    "pinyin": "lèi",
+    "ja": "疲れている",
+    "example_zh": "我很累，想休息。",
+    "example_pinyin": "wǒ hěn lèi, xiǎng xiūxi.",
+    "example_ja": "私は疲れているので、休みたいです。",
+    "audio_word": "audio/lei_word.mp3",
+    "audio_example": "audio/lei_example.mp3"
+  },
+  {
+    "date": "2026-12-24",
+    "hsk": 2,
+    "zh": "等",
+    "pinyin": "děng",
+    "ja": "待つ",
+    "example_zh": "我在等朋友。",
+    "example_pinyin": "wǒ zài děng péngyou.",
+    "example_ja": "私は友達を待っています。",
+    "audio_word": "audio/deng_word.mp3",
+    "audio_example": "audio/deng_example.mp3"
   }
 ]
