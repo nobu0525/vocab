@@ -2866,5 +2866,41 @@
     "example_ja": "私は友達を待っています。",
     "audio_word": "audio/deng_word.mp3",
     "audio_example": "audio/deng_example.mp3"
+  },
+  {
+    "date": "2026-12-25",
+    "hsk": 2,
+    "zh": "帮助",
+    "pinyin": "bāngzhù",
+    "ja": "助ける、手伝う／助け",
+    "example_zh": "谢谢你的帮助。",
+    "example_pinyin": "xièxie nǐ de bāngzhù.",
+    "example_ja": "助けてくれてありがとう。",
+    "audio_word": "audio/bangzhu_word.mp3",
+    "audio_example": "audio/bangzhu_example.mp3"
+  },
+  {
+    "date": "2026-12-25",
+    "hsk": 2,
+    "zh": "上班",
+    "pinyin": "shàngbān",
+    "ja": "出勤する、仕事に行く",
+    "example_zh": "爸爸八点上班。",
+    "example_pinyin": "bàba bā diǎn shàngbān.",
+    "example_ja": "お父さんは8時に出勤します。",
+    "audio_word": "audio/shangban_word.mp3",
+    "audio_example": "audio/shangban_example.mp3"
+  },
+  {
+    "date": "2026-12-25",
+    "hsk": 2,
+    "zh": "穿",
+    "pinyin": "chuān",
+    "ja": "着る、（靴などを）履く",
+    "example_zh": "我穿新衣服。",
+    "example_pinyin": "wǒ chuān xīn yīfu.",
+    "example_ja": "私は新しい服を着ます。",
+    "audio_word": "audio/chuan_word.mp3",
+    "audio_example": "audio/chuan_example.mp3"
   }
 ]
