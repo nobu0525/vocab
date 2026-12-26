@@ -2902,5 +2902,41 @@
     "example_ja": "私は新しい服を着ます。",
     "audio_word": "audio/chuan_word.mp3",
     "audio_example": "audio/chuan_example.mp3"
+  },
+  {
+    "date": "2026-12-26",
+    "hsk": 2,
+    "zh": "给",
+    "pinyin": "gěi",
+    "ja": "あげる、くれる、与える",
+    "example_zh": "妈妈给我一个苹果。",
+    "example_pinyin": "māma gěi wǒ yí ge píngguǒ.",
+    "example_ja": "お母さんは私にリンゴを1つくれます。",
+    "audio_word": "audio/gei_word.mp3",
+    "audio_example": "audio/gei_example.mp3"
+  },
+  {
+    "date": "2026-12-26",
+    "hsk": 2,
+    "zh": "找",
+    "pinyin": "zhǎo",
+    "ja": "探す",
+    "example_zh": "我在找手机。",
+    "example_pinyin": "wǒ zài zhǎo shǒujī.",
+    "example_ja": "私は携帯電話を探しています。",
+    "audio_word": "audio/zhao_word.mp3",
+    "audio_example": "audio/zhao_example.mp3"
+  },
+  {
+    "date": "2026-12-26",
+    "hsk": 2,
+    "zh": "问",
+    "pinyin": "wèn",
+    "ja": "尋ねる、質問する",
+    "example_zh": "我想问老师。",
+    "example_pinyin": "wǒ xiǎng wèn lǎoshī.",
+    "example_ja": "私は先生に質問したいです。",
+    "audio_word": "audio/wen_word.mp3",
+    "audio_example": "audio/wen_example.mp3"
   }
 ]
