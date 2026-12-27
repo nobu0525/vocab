@@ -2938,5 +2938,41 @@
     "example_ja": "私は先生に質問したいです。",
     "audio_word": "audio/wen_word.mp3",
     "audio_example": "audio/wen_example.mp3"
+  },
+  {
+    "date": "2026-12-27",
+    "hsk": 2,
+    "zh": "开始",
+    "pinyin": "kāishǐ",
+    "ja": "始まる、始める",
+    "example_zh": "电影开始了。",
+    "example_pinyin": "diànyǐng kāishǐ le.",
+    "example_ja": "映画が始まりました。",
+    "audio_word": "audio/kaishi_word.mp3",
+    "audio_example": "audio/kaishi_example.mp3"
+  },
+  {
+    "date": "2026-12-27",
+    "hsk": 2,
+    "zh": "懂",
+    "pinyin": "dǒng",
+    "ja": "わかる、理解する",
+    "example_zh": "你懂中文吗？",
+    "example_pinyin": "nǐ dǒng Zhōngwén ma?",
+    "example_ja": "あなたは中国語がわかりますか？",
+    "audio_word": "audio/dong_word.mp3",
+    "audio_example": "audio/dong_example.mp3"
+  },
+  {
+    "date": "2026-12-27",
+    "hsk": 2,
+    "zh": "洗",
+    "pinyin": "xǐ",
+    "ja": "洗う",
+    "example_zh": "我在洗衣服。",
+    "example_pinyin": "wǒ zài xǐ yīfu.",
+    "example_ja": "私は服を洗っています。",
+    "audio_word": "audio/xi_word.mp3",
+    "audio_example": "audio/xi_example.mp3"
   }
 ]
