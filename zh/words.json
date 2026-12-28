@@ -2974,5 +2974,41 @@
     "example_ja": "私は服を洗っています。",
     "audio_word": "audio/xi_word.mp3",
     "audio_example": "audio/xi_example.mp3"
+  },
+  {
+    "date": "2026-12-28",
+    "hsk": 2,
+    "zh": "送",
+    "pinyin": "sòng",
+    "ja": "贈る、送り届ける",
+    "example_zh": "朋友送我一本书。",
+    "example_pinyin": "péngyou sòng wǒ yì běn shū.",
+    "example_ja": "友達は私に本を1冊贈ってくれます。",
+    "audio_word": "audio/song_word.mp3",
+    "audio_example": "audio/song_example.mp3"
+  },
+  {
+    "date": "2026-12-28",
+    "hsk": 2,
+    "zh": "错",
+    "pinyin": "cuò",
+    "ja": "間違っている、間違える",
+    "example_zh": "对不起，我写错了。",
+    "example_pinyin": "duìbuqǐ, wǒ xiěcuò le.",
+    "example_ja": "ごめんなさい、書き間違えました。",
+    "audio_word": "audio/cuo_word.mp3",
+    "audio_example": "audio/cuo_example.mp3"
+  },
+  {
+    "date": "2026-12-28",
+    "hsk": 2,
+    "zh": "准备",
+    "pinyin": "zhǔnbèi",
+    "ja": "準備する",
+    "example_zh": "妈妈在准备晚饭。",
+    "example_pinyin": "māma zài zhǔnbèi wǎnfàn.",
+    "example_ja": "お母さんは夕食を準備しています。",
+    "audio_word": "audio/zhunbei_word.mp3",
+    "audio_example": "audio/zhunbei_example.mp3"
   }
 ]
