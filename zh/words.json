@@ -3010,5 +3010,41 @@
     "example_ja": "お母さんは夕食を準備しています。",
     "audio_word": "audio/zhunbei_word.mp3",
     "audio_example": "audio/zhunbei_example.mp3"
+  },
+  {
+    "date": "2026-12-29",
+    "hsk": 2,
+    "zh": "可以",
+    "pinyin": "kěyǐ",
+    "ja": "〜してもよい、〜できる",
+    "example_zh": "我可以坐这儿吗？",
+    "example_pinyin": "wǒ kěyǐ zuò zhèr ma?",
+    "example_ja": "ここに座ってもいいですか？",
+    "audio_word": "audio/keyi_word.mp3",
+    "audio_example": "audio/keyi_example.mp3"
+  },
+  {
+    "date": "2026-12-29",
+    "hsk": 2,
+    "zh": "玩",
+    "pinyin": "wán",
+    "ja": "遊ぶ",
+    "example_zh": "孩子们在外面玩。",
+    "example_pinyin": "háizimen zài wàimiàn wán.",
+    "example_ja": "子供たちは外で遊んでいます。",
+    "audio_word": "audio/wan_word.mp3",
+    "audio_example": "audio/wan_example.mp3"
+  },
+  {
+    "date": "2026-12-29",
+    "hsk": 2,
+    "zh": "高",
+    "pinyin": "gāo",
+    "ja": "高い、背が高い",
+    "example_zh": "我哥哥很高。",
+    "example_pinyin": "wǒ gēge hěn gāo.",
+    "example_ja": "私の兄は背が高いです。",
+    "audio_word": "audio/gao_word.mp3",
+    "audio_example": "audio/gao_example.mp3"
   }
 ]
