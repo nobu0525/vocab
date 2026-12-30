@@ -3046,5 +3046,41 @@
     "example_ja": "私の兄は背が高いです。",
     "audio_word": "audio/gao_word.mp3",
     "audio_example": "audio/gao_example.mp3"
+  },
+  {
+    "date": "2026-12-30",
+    "hsk": 2,
+    "zh": "票",
+    "pinyin": "piào",
+    "ja": "チケット、切符",
+    "example_zh": "我买了两张票。",
+    "example_pinyin": "wǒ mǎi le liǎng zhāng piào.",
+    "example_ja": "私はチケットを2枚買いました。",
+    "audio_word": "audio/piao_word.mp3",
+    "audio_example": "audio/piao_example.mp3"
+  },
+  {
+    "date": "2026-12-30",
+    "hsk": 2,
+    "zh": "雪",
+    "pinyin": "xuě",
+    "ja": "雪",
+    "example_zh": "外面的雪很大。",
+    "example_pinyin": "wàimiàn de xuě hěn dà.",
+    "example_ja": "外は雪がたくさん降っています。",
+    "audio_word": "audio/xue_word.mp3",
+    "audio_example": "audio/xue_example.mp3"
+  },
+  {
+    "date": "2026-12-30",
+    "hsk": 2,
+    "zh": "介绍",
+    "pinyin": "jièshào",
+    "ja": "紹介する",
+    "example_zh": "我来介绍一下。",
+    "example_pinyin": "wǒ lái jièshào yíxià.",
+    "example_ja": "ちょっとご紹介します。",
+    "audio_word": "audio/jieshao_word.mp3",
+    "audio_example": "audio/jieshao_example.mp3"
   }
 ]
