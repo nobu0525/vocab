@@ -3082,5 +3082,41 @@
     "example_ja": "ちょっとご紹介します。",
     "audio_word": "audio/jieshao_word.mp3",
     "audio_example": "audio/jieshao_example.mp3"
+  },
+  {
+    "date": "2026-12-31",
+    "hsk": 2,
+    "zh": "去年",
+    "pinyin": "qùnián",
+    "ja": "去年",
+    "example_zh": "我去年去了中国。",
+    "example_pinyin": "wǒ qùnián qù le Zhōngguó.",
+    "example_ja": "私は去年、中国に行きました。",
+    "audio_word": "audio/qunian_word.mp3",
+    "audio_example": "audio/qunian_example.mp3"
+  },
+  {
+    "date": "2026-12-31",
+    "hsk": 2,
+    "zh": "为什么",
+    "pinyin": "wèishénme",
+    "ja": "なぜ、どうして",
+    "example_zh": "你为什么不吃？",
+    "example_pinyin": "nǐ wèishénme bù chī?",
+    "example_ja": "どうして食べないのですか？",
+    "audio_word": "audio/weishenme_word.mp3",
+    "audio_example": "audio/weishenme_example.mp3"
+  },
+  {
+    "date": "2026-12-31",
+    "hsk": 2,
+    "zh": "问题",
+    "pinyin": "wèntí",
+    "ja": "質問、問題",
+    "example_zh": "我有一个问题。",
+    "example_pinyin": "wǒ yǒu yí ge wèntí.",
+    "example_ja": "質問が1つあります。",
+    "audio_word": "audio/wenti_word.mp3",
+    "audio_example": "audio/wenti_example.mp3"
   }
 ]
