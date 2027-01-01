@@ -3118,5 +3118,41 @@
     "example_ja": "質問が1つあります。",
     "audio_word": "audio/wenti_word.mp3",
     "audio_example": "audio/wenti_example.mp3"
+  },
+  {
+    "date": "2027-01-01",
+    "hsk": 2,
+    "zh": "希望",
+    "pinyin": "xīwàng",
+    "ja": "希望する、〜だといいな／希望",
+    "example_zh": "我希望明天不下雨。",
+    "example_pinyin": "wǒ xīwàng míngtiān bú xià yǔ.",
+    "example_ja": "明日、雨が降らないといいな。",
+    "audio_word": "audio/xiwang_word.mp3",
+    "audio_example": "audio/xiwang_example.mp3"
+  },
+  {
+    "date": "2027-01-01",
+    "hsk": 2,
+    "zh": "觉得",
+    "pinyin": "juéde",
+    "ja": "〜と思う、〜と感じる",
+    "example_zh": "我觉得很好吃。",
+    "example_pinyin": "wǒ juéde hěn hǎochī.",
+    "example_ja": "とてもおいしいと思います。",
+    "audio_word": "audio/juede_word.mp3",
+    "audio_example": "audio/juede_example.mp3"
+  },
+  {
+    "date": "2027-01-01",
+    "hsk": 2,
+    "zh": "告诉",
+    "pinyin": "gàosu",
+    "ja": "伝える、教える",
+    "example_zh": "请告诉我你的名字。",
+    "example_pinyin": "qǐng gàosu wǒ nǐ de míngzi.",
+    "example_ja": "あなたの名前を教えてください。",
+    "audio_word": "audio/gaosu_word.mp3",
+    "audio_example": "audio/gaosu_example.mp3"
   }
 ]
