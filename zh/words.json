@@ -3154,5 +3154,41 @@
     "example_ja": "あなたの名前を教えてください。",
     "audio_word": "audio/gaosu_word.mp3",
     "audio_example": "audio/gaosu_example.mp3"
+  },
+  {
+    "date": "2027-01-02",
+    "hsk": 1,
+    "zh": "饭店",
+    "pinyin": "fàndiàn",
+    "ja": "レストラン、ホテル",
+    "example_zh": "这家饭店很大。",
+    "example_pinyin": "zhè jiā fàndiàn hěn dà.",
+    "example_ja": "このレストラン（ホテル）は大きいです。",
+    "audio_word": "audio/fandian_word.mp3",
+    "audio_example": "audio/fandian_example.mp3"
+  },
+  {
+    "date": "2027-01-02",
+    "hsk": 2,
+    "zh": "颜色",
+    "pinyin": "yánsè",
+    "ja": "色",
+    "example_zh": "你喜欢什么颜色？",
+    "example_pinyin": "nǐ xǐhuan shénme yánsè?",
+    "example_ja": "何色が好きですか？",
+    "audio_word": "audio/yanse_word.mp3",
+    "audio_example": "audio/yanse_example.mp3"
+  },
+  {
+    "date": "2027-01-02",
+    "hsk": 2,
+    "zh": "运动",
+    "pinyin": "yùndòng",
+    "ja": "運動（する）、スポーツ",
+    "example_zh": "我喜欢运动。",
+    "example_pinyin": "wǒ xǐhuan yùndòng.",
+    "example_ja": "私は運動が好きです。",
+    "audio_word": "audio/yundong_word.mp3",
+    "audio_example": "audio/yundong_example.mp3"
   }
 ]
